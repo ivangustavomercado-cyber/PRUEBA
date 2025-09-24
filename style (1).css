@@ -1,0 +1,261 @@
+
+
+
+ /* ===== Estilos Generales ===== */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  color: rgb(76, 28, 207);/* Color de letra necesitas atención medica */
+}
+
+/* ===== Navbar ===== */
+.navbar {
+  background: linear-gradient(90deg, #239ef0, #00f2fe); /* Gradiente divertido */
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1); /* Sombra ligera */
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar-brand {
+  color:#2406e3 !important; /* Color del texto del navbar */
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+
+/* Links del menú */
+.navbar-nav .nav-link {
+  position: relative;
+  transition: all 0.3s ease;
+  color: #fff !important;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #1100ff !important; /* Cambio de color al pasar el mouse */
+}
+
+.navbar-nav .nav-link::after {
+  content: '';
+  display: block;
+  width: 0;
+  height: 2px;
+  background: #ffffff;
+  transition: width 0.3s;
+}
+
+.navbar-nav .nav-link:hover::after {
+  width: 100%; /* Subrayado animado */
+}
+
+/* Botón destacado “Pedir Turno” */
+.navbar .btn {
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.navbar .btn:hover {
+  transform: translateY(-3px); /* Leve animación */
+  box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+}
+
+
+/* Fondo en degradé para todos los cards de servicios */
+#serviciosCollapse .card {
+  background: linear-gradient(135deg, #4facfe, #00f2fe); /* mismo degradé que el navbar */
+  color: #f70505;               /* color de texto general */
+  border: none;              /* quita el borde */
+  border-radius: 10px;       /* esquinas redondeadas */
+  transition: transform 0.3s, box-shadow 0.3s;
+  cursor: pointer;
+  padding: 20px;
+}
+
+/* Efecto hover: que se levante un poquito */
+#serviciosCollapse .card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+}
+
+/* Títulos dentro del card */
+#serviciosCollapse .card-title {
+  font-size: 1.5rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  margin-bottom: 0.5rem;
+  color: #fff; /* cambia color de texto de card nuestros Servicios */
+}
+
+/* Fondo en degradé para todos los cards del equipo */
+#equipoCollapse .card {
+  background: linear-gradient(135deg, #4facfe, #00f2fe); /* mismo degradé que navbar y servicios */
+  color: rgb(66, 1, 247);                /* color de texto card nuestro equipo */
+  border: none;               /* quita el borde */
+  border-radius: 10px;        /* esquinas redondeadas */
+  transition: transform 0.3s, box-shadow 0.3s;
+  cursor: pointer;
+  padding: 20px;
+}
+
+/* Texto descriptivo */
+#serviciosCollapse .card-text {
+  font-size: 1rem;
+  color: #4c01fa; /* texto descriptivo de nuestros servicios */
+}
+/* ===== Collapse del equipo ===== */
+.collapse .card {
+  transition: transform 0.3s;
+}
+
+.collapse .card:hover {
+  transform: translateY(-5px);
+}
+
+/* ===== Carrusel  ===== */
+#inicio .carousel-item img {
+  height: 400px; /* Ajusta según quieras */
+  object-fit: cover;
+  width: 100%;
+}
+#inicio .carousel-caption h2 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #18de0e !important; /* Color del título del carrusel */
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.7); /* Sombra para mejor legibilidad */
+}
+#inicio .carousel-caption p {
+  color:#fa0202; /* Color del párrafo del carrusel */
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.7); /* Sombra para mejor legibilidad */
+}
+
+/* ===== Footer ===== */
+footer {
+  font-size: 14px;
+  background: linear-gradient(90deg, #4facfe, #00f2fe); /* Mismo degradado que navbar */
+  color: #fff; /* Texto blanco para que contraste */
+  padding: 100px 0;
+
+}
+
+/* ===== Opcionales: espaciados y márgenes ===== */
+.my-4 {
+  margin-top: 1.5rem !important;
+  margin-bottom: 1.5rem !important;
+}
+
+.mb-3 {
+  margin-bottom: 1rem !important;
+}
+
+/* Navbar en todas las páginas */
+.navbar {
+  background: linear-gradient(90deg, #4facfe, #00f2fe);
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar .navbar-brand {
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+
+/*BOTONES DERECHOS DE BARRA DE NAVEGACIÓN*/
+.navbar .nav-link {
+  color: #f8f7f7 !important; /* COLOR LETRA DE LA BARRA DE NAVEGACIÓN */
+  transition: all 0.3s ease;
+}
+
+.navbar .nav-link:hover {
+  color: #1100ff !important;
+}
+
+.navbar .nav-link::after {
+  content: '';
+  display: block;
+  width: 0;
+  height: 2px;
+  background: #fff;/* COLOR DE SUBRAYADO DE LA BARRA DE NAVEGACIÓN */
+  transition: width 0.3s;
+}
+
+.navbar .nav-link:hover::after {
+  width: 100%;
+}
+
+.navbar .btn {
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.navbar .btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+}
+
+/* Nubesita flotante */
+.nubesita-flotante {
+  position: fixed;
+  top: 200px; /* Altura desde el top: podés ajustar */
+  right: 20px;
+  z-index: 9999;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-decoration: none;
+  animation: flotar 3s ease-in-out infinite;
+}
+
+.nubesita-flotante img {
+  filter: drop-shadow(0 2px 4px rgba(0,0,0,0.2));
+  transition: transform 0.3s;
+}
+
+.nubesita-flotante:hover img {
+  transform: scale(1.1);
+}
+
+.mensaje-nube {
+  background-color: #ffffffcc;/* Fondo blanco semi-transparente de la nube */
+  color: #333;
+  font-weight: bold;
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-size: 14px;
+  margin-top: 5px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+@keyframes flotar {
+  0%   { transform: translateY(0px); }
+  50%  { transform: translateY(-10px); }
+  100% { transform: translateY(0px); }
+}
+
+#popup-imagen {
+  display: none;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: white;
+  padding: 15px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.5);
+  z-index: 1050;
+  border-radius: 8px;
+  max-width: 90%;
+  max-height: 90%;
+  overflow: auto;
+}
+
+#cerrar-popup {
+  position: absolute;
+  top: 5px;
+  right: 10px;
+  background: transparent;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  font-weight: bold;
+}
